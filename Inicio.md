@@ -1,4 +1,4 @@
-# Bienvenido a SDC Wiki.
+# Bienvenido a SDC Wiki
 ***
 
 ![SplashScreen](https://github.com/ArielCalix/DistribucionDeClases/blob/master/SDC%20Wiki/SDCSplash.jpg)
