@@ -1,6 +1,3 @@
-# Bienvenido a SDC Wiki
-***
-
 ![SplashScreen](https://github.com/ArielCalix/DistribucionDeClases/blob/master/SDC%20Wiki/SDCSplash.jpg)
 
 Esta es la pagina principal de la Wiki para el proyecto SDC - Sistema de Distribución de Clases, el cual tiene como objetivo facilitar a los docentes que son coordinadores académicos, la administración de la carga académica.
