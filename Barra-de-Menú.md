@@ -1,4 +1,3 @@
-# Barra de Menu
 ![MenuItems](https://github.com/ArielCalix/DistribucionDeClases/blob/master/SDC%20Wiki/SDCMenuItems.jpg)
 
 En orden de la imagen:
