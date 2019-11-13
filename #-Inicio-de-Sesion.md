@@ -1,4 +1,3 @@
-# Pantalla de Inicio de Sesion
 ![SDCLogin](https://github.com/ArielCalix/DistribucionDeClases/blob/master/SDC%20Wiki/SDCLogin.jpg)
 
 En esta pantalla deberás introducir tus credenciales (nombre de usuario y contraseña), pulsar el botón aceptar, y luego aceptar en el mensaje de bienvenida.
